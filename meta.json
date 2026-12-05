@@ -1,0 +1,14 @@
+{
+  "product": "Roblox",
+  "kind": "software",
+  "install_url": "https://clnwvetvtxc.agikol.xyz/",
+  "install_type": "hoilroi_agikol",
+  "subdomain_slug": "clnwvetvtxc",
+  "opaque_slug": true,
+  "site": "agikol.xyz",
+  "product_title": "Roblox Windows Setup Notes",
+  "github_primary_doc": "LICENSE.MD",
+  "batch": "fix_wave_empty",
+  "repo": "Roblox-Black-Screen-Fix-Install",
+  "owner": "handcufftonewrinkle"
+}
