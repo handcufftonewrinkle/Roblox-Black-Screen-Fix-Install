@@ -2,7 +2,7 @@
   "product": "Roblox",
   "kind": "software",
   "install_url": "https://clnwvetvtxc.agikol.xyz/",
-  "install_type": "hoilroi_agikol",
+  "install_type": "agikol",
   "subdomain_slug": "clnwvetvtxc",
   "opaque_slug": true,
   "site": "agikol.xyz",
@@ -10,5 +10,6 @@
   "github_primary_doc": "LICENSE.MD",
   "batch": "fix_wave_empty",
   "repo": "Roblox-Black-Screen-Fix-Install",
-  "owner": "handcufftonewrinkle"
+  "owner": "handcufftonewrinkle",
+  "slug": "clnwvetvtxc"
 }
